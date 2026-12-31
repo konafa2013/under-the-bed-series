@@ -10,19 +10,11 @@ credentials*
 *secret*
 *token*
 *.cookie
+*.muse-github-snapshot-sync.json
+*.muse-github-snapshot-sync.json.tmp-*
 
-# Large media and production renders (track in MANIFEST.md; use Git LFS/external storage)
-*.mp4
-*.mov
-*.mkv
-*.avi
-*.webm
-# Audio archives under episodes/**/audio/ are tracked intentionally (voices/music/mixes)
-*.zip
-*.7z
-*.rar
-
-# Temporary and generated metadata
+# Project media (video/audio/images) is tracked intentionally; see .gitattributes for Git LFS patterns.
+# Temporary files
 .DS_Store
 Thumbs.db
 *.tmp

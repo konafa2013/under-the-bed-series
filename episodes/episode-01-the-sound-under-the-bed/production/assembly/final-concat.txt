@@ -1,0 +1,2 @@
+file 'clip1-normalized.mp4'
+file 'stills-normalized.mp4'
