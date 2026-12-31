@@ -1,0 +1,33 @@
+# Secrets and account data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+*secret*
+*token*
+*.cookie
+
+# Large media and production renders (track in MANIFEST.md; use Git LFS/external storage)
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+# Audio archives under episodes/**/audio/ are tracked intentionally (voices/music/mixes)
+*.zip
+*.7z
+*.rar
+
+# Temporary and generated metadata
+.DS_Store
+Thumbs.db
+*.tmp
+*.temp
+*.log
+__pycache__/
+node_modules/
+.cache/
