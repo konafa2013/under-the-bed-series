@@ -4,10 +4,10 @@
 
 - المشروع: سكان تحت السرير
 - إجمالي الملفات المجهزة محليًا: 47 (125,256,251 bytes قبل تحديث هذا التوثيق)
-- **المرفوع فعلًا إلى GitHub: 46 من 47 ملفًا** في المستودع الخاص `konafa2013/under-the-bed-series`.
+- **المحفوظ فعلًا على GitHub: 47 من 47 ملفًا** في المستودع الخاص `konafa2013/under-the-bed-series`: 46 في شجرة المستودع وملف خام واحد في Release.
 - ملفات نصية (UTF-8): 17 — رُفعت عبر GitHub connector.
-- ملفات ثنائية: 30 — رُفع منها **29 فعلًا من واجهة GitHub** (صور/صوت/فيديو/ZIP)، وآخر commit معروف لرفع الثنائيات `86e452f`.
-- المتبقي الوحيد: `episodes/episode-01-the-sound-under-the-bed/video/clips/clip1-opening-raw.mp4` بحجم **34,756,491 bytes**؛ لم يُرفع بعد لأنه يتجاوز حد واجهة الويب، ويُحفظ عبر **Git LFS** أو كـ**GitHub Release asset**.
+- ملفات ثنائية: 30 — رُفع **29 فعلًا من واجهة GitHub** إلى شجرة المستودع (صور/صوت/فيديو/ZIP)، وآخر commit معروف لرفعها `86e452f`، والملف الثلاثون مرفوع في Release.
+- الكليب الخام `episodes/episode-01-the-sound-under-the-bed/video/clips/clip1-opening-raw.mp4` بحجم **34,756,491 bytes** مرفوع فعلًا كأصل باسم `clip1-opening-raw.mp4` في Release الخاص [«خامات الحلقة الأولى الخام»](https://github.com/konafa2013/under-the-bed-series/releases/tag/episode-01-raw-assets)، لأنه يتجاوز حد واجهة الويب.
 - الأصول الأصلية لم تُحذف ولم تُنقل.
 - فحص الأسرار قبل تحديث التوثيق: لا توكنات/كلمات مرور/مفاتيح في الملفات النصية المجهزة؛ ملفات sync records مستبعدة من الرفع.
 
@@ -50,7 +50,7 @@
 | `episodes/episode-01-the-sound-under-the-bed/references/keyframe-photo-discovery.webp` | 462.5 KB | ثنائي — **مرفوع فعلًا** من واجهة GitHub |
 | `episodes/episode-01-the-sound-under-the-bed/script/episode-01-production-package.md` | 5.1 KB | نصي — **مرفوع فعلًا** عبر GitHub connector |
 | `episodes/episode-01-the-sound-under-the-bed/video/clips/clip1-normalized.mp4` | 9.0 MB | ثنائي — **مرفوع فعلًا** من واجهة GitHub |
-| `episodes/episode-01-the-sound-under-the-bed/video/clips/clip1-opening-raw.mp4` | 33.1 MB | ثنائي — **غير مرفوع بعد**؛ 34,756,491 bytes، يحتاج Git LFS أو Release asset |
+| `episodes/episode-01-the-sound-under-the-bed/video/clips/clip1-opening-raw.mp4` | 33.1 MB | ثنائي — **مرفوع فعلًا في Release** «خامات الحلقة الأولى الخام»؛ 34,756,491 bytes |
 | `episodes/episode-01-the-sound-under-the-bed/video/clips/still3-climb.mp4` | 2.5 MB | ثنائي — **مرفوع فعلًا** من واجهة GitHub |
 | `episodes/episode-01-the-sound-under-the-bed/video/clips/still4-photo.mp4` | 1.2 MB | ثنائي — **مرفوع فعلًا** من واجهة GitHub |
 | `episodes/episode-01-the-sound-under-the-bed/video/clips/still5-return.mp4` | 2.5 MB | ثنائي — **مرفوع فعلًا** من واجهة GitHub |
